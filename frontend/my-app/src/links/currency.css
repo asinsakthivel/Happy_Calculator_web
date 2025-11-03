@@ -1,0 +1,95 @@
+.full{
+    background-image: url("../photos/money1.jpg"); /* truncated for clarity */
+  background-position: center;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+}
+/* Transparent container with blur */
+.converter-container {
+  max-width: 400px;
+  margin: 80px auto;
+  padding: 30px 25px;
+  background: rgba(255, 192, 203, 0.25); /* pink with transparency */
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(255, 105, 180, 0.3);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 105, 180, 0.4);
+  color: #880e4f;
+}
+
+/* Title styling remains the same */
+.converter-title {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 25px;
+  text-shadow: 1px 1px 3px #fff1f8;
+}
+
+/* Inputs and selects with transparent background */
+.input-group input,
+.input-group select {
+  padding: 10px 15px;
+  font-size: 1rem;
+  border-radius: 10px;
+  border: none;
+  background: rgba(255, 255, 255, 0.6);
+  box-shadow: inset 0 3px 7px rgba(0, 0, 0, 0.1);
+  transition: box-shadow 0.3s ease, background-color 0.3s ease;
+  color: #550033;
+}
+
+.input-group input::placeholder {
+  color: #a45375;
+}
+
+.input-group input:focus,
+.input-group select:focus {
+  outline: none;
+  box-shadow: 0 0 12px #ff69b4;
+  background-color: rgba(255, 240, 246, 0.9);
+}
+
+.currency-selectors {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.currency-selectors .input-group {
+  flex: 1;
+}
+
+.btn-convert {
+  background-color: #d81b60;
+  color: white;
+  font-weight: 700;
+  width: 100%;
+  padding: 14px;
+  font-size: 1.2rem;
+  border-radius: 30px;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 8px 15px rgba(216, 27, 96, 0.7);
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.btn-convert:hover {
+  background-color: #ad1457;
+  box-shadow: 0 10px 20px rgba(173, 20, 87, 0.9);
+}
+
+.result {
+  margin-top: 30px;
+  font-size: 1.4rem;
+  font-weight: 700;
+  text-align: center;
+  color: #b31256;
+  padding: 15px 10px;
+  background: rgba(255, 240, 246, 0.7);
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(245, 0, 87, 0.25);
+  user-select: none;
+}

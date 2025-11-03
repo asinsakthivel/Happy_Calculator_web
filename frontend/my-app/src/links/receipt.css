@@ -1,0 +1,63 @@
+.receipt-container {
+  background-image: url("../photos/bg_gross.jpg"); /* truncated for clarity */
+  background-position: center;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+}
+
+.table{
+    background-color: #f48fb1;
+}
+
+/* Pink theme */
+.text-pink {
+  color: #e91e63;
+  text-align: center;
+  font-family:cursive ;
+}
+
+.pink-border {
+  border: 2px solid #f48fb1;
+}.pink-table {
+  background-color: #ffe6f0; /* light pink for entire table */
+}
+
+.pink-header {
+  background-color: #ff69b4; /* deeper pink for header */
+}
+.pink-table tbody tr:hover {
+  background-color: #ffd6e8;
+}
+
+.btn-add {
+  background-color: #e91e63;
+  border: 2px solid #e91e63;
+  color: #e91e63;
+}
+
+.btn-outline-danger {
+  border: 2px solid #e91e63;
+  color: #e91e63;
+  background-color: transparent;
+  transition: 0.3s;
+}
+
+.btn-outline-danger:hover {
+  background-color: #e91e63;
+  color: white;
+}
+
+.table-pink {
+  background-color: pink;
+}
+
+.cursor-pointer {
+  cursor: pointer;
+  font-size: 1.2rem;
+}
+
+/* Optional: Smooth font and cleaner input */
+input.form-control {
+  font-size: 1rem;
+}

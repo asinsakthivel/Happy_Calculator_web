@@ -1,0 +1,106 @@
+.percentage-container {
+  margin: 0;
+  padding: 0;
+  background: url('https://images.unsplash.com/photo-1496307653780-42ee777d4833?auto=format&fit=crop&w=1470&q=80') no-repeat center center fixed;
+  background-size: cover;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  max-width: 800px;
+  margin:auto;
+  padding: 30px 25px;
+  color: #6a1b4d;
+  text-align: center;
+
+}
+
+
+
+.title {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 25px;
+  color: #ad1457;
+  text-shadow: 1px 1px 2px white;
+}
+
+.input-group {
+  margin-bottom: 18px;
+  text-align: left;
+}
+
+.input-group label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 12px 15px;
+  border: none;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.8);
+  font-size: 1rem;
+  box-shadow: inset 0 3px 5px rgba(0, 0, 0, 0.1);
+}
+
+.input-group input:focus {
+  outline: none;
+  background-color: #ffe6f0;
+  box-shadow: 0 0 10px #ff69b4;
+}
+
+.btn-calculate {
+  background-color: #e91e63;
+  color: white;
+  font-weight: bold;
+  width: 100%;
+  padding: 12px;
+  font-size: 1.1rem;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  box-shadow: 0 8px 16px rgba(233, 30, 99, 0.5);
+  transition: background 0.3s ease;
+}
+
+.btn-calculate:hover {
+  background-color: #c2185b;
+}
+
+.result {
+  margin-top: 20px;
+  background: rgba(255, 240, 250, 0.8);
+  padding: 15px;
+  border-radius: 10px;
+  font-size: 1.2rem;
+  color: #880e4f;
+  box-shadow: 0 5px 10px rgba(245, 0, 87, 0.15);
+}
+.dial-pad {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.dial-btn {
+  background-color: #f48fb1;
+  border: none;
+  padding: 15px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #0b0b0b;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  box-shadow: 0 4px 10px rgba(255, 105, 135, 0.4);
+}
+
+.dial-btn:hover {
+  background-color: #ec407a;
+}
+
+.dial-btn:active {
+  background-color: #d81b60;
+}
+

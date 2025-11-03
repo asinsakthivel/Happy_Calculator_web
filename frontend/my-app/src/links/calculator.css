@@ -1,0 +1,144 @@
+.calculator-container {
+  width: 500px;
+  height: 350px;
+  margin: 5px auto;
+  padding: 15px 20px;
+  background-color: rgb(241, 226, 226);
+  border: 2px solid #ddd;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  box-sizing: border-box;
+}
+
+/* Title */
+.calculator-title {
+  font-size: 22px;
+  color: #880e4f;
+  font-weight: 700;
+  margin-bottom: 4px;
+  user-select: none;
+  line-height: 1.2;
+  text-align: center;
+  margin-top:10px;
+}
+
+/* Input & result */
+.calculator-input {
+  height: 36px;
+  font-size: 18px;
+  padding: 0 12px;
+  border: 1.5px solid #ccc;
+  border-radius: 6px;
+  text-align: right;
+  background-color: #fafafa;
+  box-sizing: border-box;
+  user-select: none;
+}
+
+.calculator-result {
+  height: 24px;
+  font-size: 24px;
+  color: #0f0f0f;
+  font-weight: 600;
+  text-align: right;
+  padding-right: 10px;
+  user-select: none;
+}
+
+/* Buttons container */
+.calculator-button-grid {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* Number buttons grid: 3 columns */
+.number-pad {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+/* Operator buttons grid: 4 columns */
+.operator-pad {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+
+/* Action buttons grid: 3 columns */
+.action-buttons {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+/* Button styles */
+.calculator-button,
+.operator-button,
+.clear-button,
+.equal-button {
+  height: 36px;             /* smaller button height */
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  font-size: 20px;
+  cursor: pointer;
+  color: #fff;
+  box-shadow: 0 3px 8px rgba(255, 105, 180, 0.3);
+  transition: all 0.25s ease;
+  user-select: none;
+  padding: 0;               /* no extra padding */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Number buttons pink */
+.calculator-button {
+  background: linear-gradient(135deg, #ffb6c1, #ff69b4);
+}
+
+/* Operator buttons purple */
+.operator-button {
+  background: linear-gradient(135deg, #ce93d8, #ba68c8);
+}
+
+/* Clear buttons red */
+.clear-button {
+  background: linear-gradient(135deg, #b0b0b0, #7d7d7d);
+  box-shadow: 0 3px 8px rgba(125, 125, 125, 0.6);
+}
+
+.all-clear {
+  background: linear-gradient(135deg, #b0b0b0, #7d7d7d);
+  box-shadow: 0 3px 8px rgba(125, 125, 125, 0.6);
+
+}
+
+/* Equal button gray */
+.equal-button {
+  background: linear-gradient(135deg, #b0b0b0, #7d7d7d);
+  box-shadow: 0 3px 8px rgba(125, 125, 125, 0.6);
+}
+
+/* Hover and active states */
+.calculator-button:hover,
+.operator-button:hover,
+.clear-button:hover,
+.equal-button:hover {
+  filter: brightness(1.1);
+  transform: scale(1.05);
+}
+
+.calculator-button:active,
+.operator-button:active,
+.clear-button:active,
+.equal-button:active {
+  transform: scale(0.95);
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+}
