@@ -25,17 +25,17 @@ The app is designed with **custom CSS styling** for a clean, responsive, and int
 
 The calculator performs standard mathematical operations using JavaScript functions and React state management:
 
-| Operation | Formula / Method Used | Example |
-|------------|-----------------------|----------|
-| Addition | `a + b` | 10 + 5 = 15 |
-| Subtraction | `a - b` | 10 - 5 = 5 |
-| Multiplication | `a * b` | 10 × 5 = 50 |
-| Division | `a / b` | 10 ÷ 5 = 2 |
-| Percentage | `(a / 100) * b` | 10% of 200 = 20 |
-| Square Root | `Math.sqrt(a)` | √16 = 4 |
-| Power | `Math.pow(a, b)` | 2⁴ = 16 |
+The Happy Calculator supports multiple types of operations:
 
-All operations are handled dynamically using React hooks (`useState`, `useEffect`) for real-time updates on the display.
+| Category | Functionality | Example / Method Used |
+|-----------|----------------|----------------------|
+| Basic Arithmetic | Addition, Subtraction, Multiplication, Division | `a + b`, `a - b`, `a * b`, `a / b` |
+| Advanced Math | Percentage, Power, Square Root | `(a / 100) * b`, `Math.pow(a, b)`, `Math.sqrt(a)` |
+| Grocery Calculator | Calculates total cost and balance vs. budget | `total = Σ(price × quantity)` |
+| Currency Exchange | Converts amount based on exchange rate | `converted = amount × rate` |
+
+All operations are handled dynamically through React state and hooks (`useState`, `useEffect`) for real-time updates.
+
 
 ---
 
